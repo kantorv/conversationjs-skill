@@ -21,6 +21,7 @@
             "text": "A landing page for your skill, a GIF for a README or pull request, a running session followed live, and what a session cost in tokens and dollars."
         }
     ],
+    "installFrom": "conversationjs.dev",
     "try": "i want to publish the conversationjs skill on a landing page",
     "links": {
         "source": "https://github.com/sdlctools/conversationjs"
