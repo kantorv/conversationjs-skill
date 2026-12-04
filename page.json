@@ -2,7 +2,7 @@
     "$schema": "./page.schema.json",
     "skill": "skill/SKILL.md",
     "conversation": "conversation/session.jsonl",
-    "eyebrow": "A Claude Code skill",
+    "eyebrow": "",
     "title": "We made a skill",
     "accent": "which publishes a skill",
     "text": "Ask Claude to put a session on your site, publish a skill, make a GIF or work out what a session cost, and it does it with conversationjs, masking secrets before anything leaves your machine. For developers who want to show how Claude built something.",
