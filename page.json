@@ -6,7 +6,7 @@
     "title": "Show your Claude sessions",
     "accent": "on any page",
     "text": "Ask Claude to put a session on your site, publish a skill, make a GIF or work out what a session cost, and it does it with conversationjs, masking secrets before anything leaves your machine. For developers who want to show how Claude built something.",
-    "promises": ["Asks before reading logs", "Masks secrets first", "Nothing to install"],
+    "promises": ["Asks before reading logs", "Masks secrets first", "Works with Claude"],
     "features": [
         {
             "title": "A player anywhere",
