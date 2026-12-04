@@ -85,10 +85,10 @@ const installPlan = (page, words, skillUrl) => {
             { title: 'Add it to Claude Code', code: `npx skills add ${source} -g -a claude-code` },
             { title: 'Start Claude Code', code: 'claude' },
         ],
-        quick: `npx skills add ${source}`,
+        quick: `npx skills add ${source} -g -a claude-code`,
         other: {
             code: `npx skills add ${source}`,
-            text: 'Another agent, or only this project? Without the flags, the command asks which agents and where:',
+            text: 'Another agent, or only this project? Without the flags, the command asks which agents and where (Claude Code reads only its own folder: tick it in the list to include it):',
             byHand,
         },
     };
